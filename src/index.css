@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html { scroll-behavior: smooth; }
+body { @apply bg-ivory text-navy font-sans leading-relaxed; }
+section { @apply px-5 py-24 scroll-mt-16; }
+h2 { @apply font-display text-4xl md:text-5xl font-bold text-maroon text-center mb-12; }
+.wrap { @apply max-w-6xl mx-auto; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-7 py-3 font-semibold transition hover:-translate-y-0.5; }
+.gold { background: linear-gradient(120deg,#FFC24D,#FFAD00); color: #1F1F1F; box-shadow: 0 8px 24px #ffad0040; }
+.field { @apply w-full rounded border border-navy/30 bg-white p-3; }
+:focus-visible { outline: 3px solid #FFAD00; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+h2::after { content: ""; display: block; width: 90px; height: 2px; margin: 14px auto 0; background: linear-gradient(90deg,transparent,#FFAD00,transparent); }
+.frame { box-shadow: 18px 18px 0 -2px #1F1F1F, 18px 18px 0 0 #FFAD00; }
+.card { border-radius: 4px 40px 4px 4px; box-shadow: 0 12px 32px #170a2414; border: 1px solid #ffad0066; transition: transform .25s, box-shadow .25s; }
+.card:hover { transform: translateY(-6px); box-shadow: 0 20px 40px #ffad0040; }
+.icon { width: 52px; height: 52px; padding: 13px; border-radius: 50%; background: #222222; color: #FFAD00; }
+.hero { background: #282828; }
+@media (min-width: 768px) { .hero { background: linear-gradient(115deg, #282828 0 66%, #F6A724 66%); } }
+.foil { color: #FFAD00; }
+.float { animation: float 6s ease-in-out infinite; }
+.pulse { animation: pulse 2s infinite; }
+@keyframes float { 50% { transform: translateY(-12px); } }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 #ffad0099; } 100% { box-shadow: 0 0 0 16px #ffad0000; } }
+@media (prefers-reduced-motion: reduce) { .float, .pulse { animation: none; } }
